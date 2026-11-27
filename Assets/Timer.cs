@@ -16,7 +16,7 @@ public class Timer : MonoBehaviour
         else
         {
             time = 0;
-            SceneManager.LoadScene("SampleScene");
+            SceneManager.LoadScene("GameOver");
         }
         // If the time is above 0, deduct it by deltatime.
         // Otherwise load a scene if the timer reaches 0.
