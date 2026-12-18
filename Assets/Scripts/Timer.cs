@@ -24,4 +24,10 @@ public class Timer : MonoBehaviour
         timertext.text = Mathf.Floor(time).ToString();
         // Rounds the floating number into a integer that is displayed.
     }
+    public void AddTime(int extratime)
+    {
+    time = time + extratime;
+    }
+    // Function that adds extra time to the counter. Can be referenced and given a value derived from another script when called.
+
 }
